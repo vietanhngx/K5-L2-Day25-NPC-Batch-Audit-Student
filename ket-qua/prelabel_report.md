@@ -25,7 +25,7 @@ Một lỗi `checks.py` bắt được: p2 (Car, score 0,95, cách 12,9 m) ngư�
 | Frame | box_id | Class | pp_score | Vì sao không tin |
 |---|---|---|---|---|
 | s04f19 | p2 | Car | 0,95 | Score cao nhưng ngược đầu 178° (E1): score không bảo đảm hướng |
-| s04f19 | p17 | Car | 0,77 | Đáy cao hơn v1 0,38 m (E2, vượt ngưỡng 0,3 m) |
+| s04f19 | p17 | Car | 0,77 | Đáy cao hơn v1 0,38 m (E2, vượt ngưỡng 0,3 m) và chiều cao lệch 17% (E3) |
 | s04f19 | p21 | Car | 0,60 | Score thấp nhất, cách 27,8 m (trong phạm vi 30 m) nhưng v1 xóa |
 
-Tôi tin model ở Car trong khoảng 25 m về vị trí và kích thước: 12 box Car trong 25 m không box nào bị xóa, 9 giữ nguyên, và không box nào lệch tâm quá 0,3 m hay sai kích thước; 3 box phải sửa đều do hướng hoặc độ cao đáy. Tôi không tin model về hướng xe (2 box ngược đầu dù score ≥ 0,86) và về Cyclist (model bỏ sót cả 2 Cyclist của frame).
+Tôi tin model ở Car trong khoảng 25 m về vị trí và kích thước: 12 box Car trong 25 m không box nào bị xóa, 9 giữ nguyên, không box nào lệch tâm quá 0,3 m (lớn nhất 0,26 m), chỉ p17 sai kích thước (cao lệch 17%, vượt ngưỡng E3 15%); 3 box phải sửa đều do hướng hoặc độ cao. Tôi không tin model về hướng xe (2 box ngược đầu dù score ≥ 0,86) và về Cyclist (model bỏ sót cả 2 Cyclist của frame).
