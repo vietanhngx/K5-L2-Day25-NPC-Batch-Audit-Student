@@ -52,4 +52,14 @@ Cách chọn box:
 
 ## 5. Thay đổi sau khóa
 
-- Chưa có thay đổi.
+Ghi chú: kế hoạch được push lúc 17:26, trễ so với hạn 15:00. Các mục 1–4 phía trên là bản gốc lúc push; mọi thay đổi ghi bên dưới, kèm giờ (theo commit) và lý do.
+
+- **Thay đổi 1 (16:47 · ngưỡng L-XY, P2):** script không dùng ngưỡng "khoảng cách tâm box → tâm điểm > 0,30 m" ở H3 mà dùng `|median_du| > 0,55 m` hoặc `|median_dv| > 0,35 m` theo trục box. Lý do: Car ở cả 6 lô đều có `median_dxy` 0,88–1,23 m, vì LiDAR chỉ quét mặt gần của xe. Ngưỡng 0,30 m sẽ gắn cờ L-XY cho cả 6 lô (`script_note.md` mục 2).
+- **Thay đổi 2 (16:47 · ngưỡng L-SIZE, P2):** script chỉ gắn cờ khi `inside_4_3 < 0,30` **và** trung vị nằm ngoài Bảng 4.3, thay cho "một chiều lệch > 15% hoặc < 70% box trong bảng". Lý do: tỉ lệ Car trong Bảng 4.3 ở các lô không lỗi chỉ 51–69%, nên ngưỡng 70% gắn cờ mọi lô. lo4 (0%) vẫn bị bắt.
+- **Thay đổi 3 (16:47 · thêm luật, P2):** thêm `batch_rule_box_flags` (L-OTHER khi tỉ lệ E6 > 45%). Luật này không có trong bảng thống kê ở mục 2. Không lô nào vượt ngưỡng.
+- **Thay đổi 4 (19:11–21:18 · chia vòng T4):** nhóm không đổi lô theo bảng chia vòng trong `TEAM.md`; mỗi người làm lô CVAT mình giữ. P3 mở và xác minh lo5, lo6 ở vòng 2–3 (thay P1 ở vòng 2, P2 ở vòng 3). P2 mở lo3, lo4 ở vòng 2 và xác minh lo4 ở vòng 3 (thay P3 ở vòng 2, P1 ở vòng 3). Hệ quả: lo1, lo2 không có ai mở box ở vòng 2–3 (xem thay đổi 5).
+- **Thay đổi 5 (21:53 · ngân sách theo lô):** dùng 19/40 lượt thay cho phân bổ ở mục 3: lo1 0/7, lo2 0/7, lo3 3/7, lo4 5/7, lo5 6/6, lo6 5/6. lo1, lo2 chưa có lượt mở box nào được ghi nhật ký; kết luận cho hai lô này dựa vào số liệu script và so sánh với các lô khác (`diagnosis.json`). lo5 dùng hết 6 lượt vì cờ L-Z/L-SIZE Pedestrian phải mở từng box mới thấy là box ma trên cây.
+- **Thay đổi 6 (19:11 · lo5 sửa bằng xóa box, P3):** cảnh báo ở lo5 không phải lỗi cả lô mà do 6 box Pedestrian ma trên cành cây (mở 6/6 xác nhận). Nhóm xóa từng box bằng `--drop` thay vì một phép dịch cả lô; sau khi xóa, lô hết cờ.
+- **Thay đổi 7 (19:44–21:20 · cách chấm QC):** phần lớn box QC chấm bằng số liệu nhãn (số điểm LiDAR, đáy so với mặt đất, hướng so với trục ego, Bảng 4.3) thay vì mở CVAT từng box; chỉ 4/60 box xem trực tiếp trên CVAT. Thêm tiêu chí E6 "Car ngang": Car lệch > 30° so với trục ego và cách trục > 8 m. Lý do: Car ngang chiếm 24–33% Car ở lo1, lo3–lo6, so với 4% ở nhãn người gán Day 24 (TK-3). Tiêu chí ghi ở `decision.md`.
+- **Thay đổi 8 (19:44–21:20 · luật quyết định với QC):** `qc_sample.py summary` gợi ý Rework cho lo1 (E2 4/11), lo3 (E6 4/10), lo5 (E6 5/10) và lo6 (E6 8/11), vì một mã lặp trên 30% mẫu, giống ngưỡng H5. Nhóm vẫn chọn Release theo bảng của README. Lý do: các mã lặp này là lỗi lẻ của model, xuất hiện ở mọi lô (Car ngang, box ma trên cây), không phải độ lệch cùng dấu trên cả một class và lệch rõ so với các lô khác (`decision.md`).
+- **Thay đổi 9 (21:18 · lo3 L-YAW, P2):** theo H4, P2 xem camera 3 Cyclist bị cờ ngược hướng ở 3 frame (dự kiến ≥ 2). Kết quả: 1 là xe (E4), 1 là box ma (E6), 1 ngược thật (E1). Nhóm bác bỏ L-YAW cả lô cho lo3 và không sửa yaw. L-YAW ở lo6 (38,5%) chưa xem camera; nhóm xét giống lo3.
