@@ -11,7 +11,7 @@ Mỗi người một dòng. Giữ nguyên cột MSSV vì `labkit` đối chiếu
 
 | MSSV | Họ và tên | Mã vai | Phần việc |
 | --- | --- | --- | --- |
-| | Tùng | P1 | Hướng dẫn + QC: `audit_plan.md`, luật quyết định, nguyên nhân gốc, `qc.csv`, `decision.md`, `diagnosis.json`; giữ máy chung (đủ 6 lô); CVAT task lo1, lo2 |
+| 2A202603280 | Trần Anh Tùng | P1 | Hướng dẫn + QC: `audit_plan.md`, luật quyết định, nguyên nhân gốc, `qc.csv`, `decision.md`, `diagnosis.json`; giữ máy chung (đủ 6 lô); CVAT task lo1, lo2 |
 | 2A202603095 | Việt Anh | P2 | Script: `batch_checks.py`, `batch_report.json`, `script_note.md`, chạy `fix_lot.py`, `lo<n>_fixed.json`, `batch_report_sau_sua.json`; CVAT task lo3, lo4 |
 | | Chu Thiên Phú | P3 | Nhật ký: `prelabel_report.md`, `audit_log.csv`, `fix_log.csv`, đếm ngân sách 40 lượt, `model_defect_report.md`, ≥ 3 phiếu `TK-*.md`; nhắc giờ, slide; CVAT task lo5, lo6 |
 
