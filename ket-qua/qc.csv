@@ -1,0 +1,61 @@
+lot,frame,box_id,class,lot_sha256,reviewer,code,level,note
+lo1,s01f29,p25,Car,47a90499516b967dd838e821dadf8454bf27f5a3c487297a8589b0e00b5cddec,,,,
+lo1,s01f59,p34,Car,47a90499516b967dd838e821dadf8454bf27f5a3c487297a8589b0e00b5cddec,,,,
+lo1,s03f21,p3,Car,47a90499516b967dd838e821dadf8454bf27f5a3c487297a8589b0e00b5cddec,,,,
+lo1,s03f21,p13,Car,47a90499516b967dd838e821dadf8454bf27f5a3c487297a8589b0e00b5cddec,,,,
+lo1,s05f39,p17,Car,47a90499516b967dd838e821dadf8454bf27f5a3c487297a8589b0e00b5cddec,,,,
+lo1,s05f39,p18,Car,47a90499516b967dd838e821dadf8454bf27f5a3c487297a8589b0e00b5cddec,,,,
+lo1,s05f39,p19,Car,47a90499516b967dd838e821dadf8454bf27f5a3c487297a8589b0e00b5cddec,,,,
+lo1,s05f39,p20,Cyclist,47a90499516b967dd838e821dadf8454bf27f5a3c487297a8589b0e00b5cddec,,,,
+lo1,s05f39,p21,Car,47a90499516b967dd838e821dadf8454bf27f5a3c487297a8589b0e00b5cddec,,,,
+lo1,s05f39,p29,Car,47a90499516b967dd838e821dadf8454bf27f5a3c487297a8589b0e00b5cddec,,,,
+lo1,s05f39,p33,Car,47a90499516b967dd838e821dadf8454bf27f5a3c487297a8589b0e00b5cddec,,,,
+lo2,s01f05,p17,Pedestrian,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,,,,
+lo2,s01f05,p21,Pedestrian,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,,,,
+lo2,s01f44,p4,Car,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,,,,
+lo2,s01f44,p16,Cyclist,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,,,,
+lo2,s01f44,p28,Pedestrian,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,,,,
+lo2,s03f33,p7,Car,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,,,,
+lo2,s03f33,p12,Cyclist,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,,,,
+lo2,s04f12,p12,Truck,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,,,,
+lo2,s04f12,p16,Cyclist,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,,,,
+lo2,s05f28,p18,Cyclist,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,,,,
+lo3,s01f33,p19,Car,5102216d5d23b1096c1a4f179e0ddb58ac0099450f2f0d5f3b1a5861e8867a18,,,,
+lo3,s01f33,p24,Car,5102216d5d23b1096c1a4f179e0ddb58ac0099450f2f0d5f3b1a5861e8867a18,,,,
+lo3,s03f14,p25,Cyclist,5102216d5d23b1096c1a4f179e0ddb58ac0099450f2f0d5f3b1a5861e8867a18,,,,
+lo3,s03f45,p10,Cyclist,5102216d5d23b1096c1a4f179e0ddb58ac0099450f2f0d5f3b1a5861e8867a18,,,,
+lo3,s03f45,p26,Car,5102216d5d23b1096c1a4f179e0ddb58ac0099450f2f0d5f3b1a5861e8867a18,,,,
+lo3,s04f59,p10,Car,5102216d5d23b1096c1a4f179e0ddb58ac0099450f2f0d5f3b1a5861e8867a18,,,,
+lo3,s05f24,p5,Car,5102216d5d23b1096c1a4f179e0ddb58ac0099450f2f0d5f3b1a5861e8867a18,,,,
+lo3,s05f24,p9,Cyclist,5102216d5d23b1096c1a4f179e0ddb58ac0099450f2f0d5f3b1a5861e8867a18,,,,
+lo3,s05f24,p15,Car,5102216d5d23b1096c1a4f179e0ddb58ac0099450f2f0d5f3b1a5861e8867a18,,,,
+lo3,s05f24,p34,Car,5102216d5d23b1096c1a4f179e0ddb58ac0099450f2f0d5f3b1a5861e8867a18,,,,
+lo4,s02f27,p26,Car,6b63f7498ed8122f182132ed554af538b7c8a3f1dc99be6a6497a6565e58f0e1,,,,
+lo4,s03f52,p1,Car,6b63f7498ed8122f182132ed554af538b7c8a3f1dc99be6a6497a6565e58f0e1,,,,
+lo4,s03f52,p31,Car,6b63f7498ed8122f182132ed554af538b7c8a3f1dc99be6a6497a6565e58f0e1,,,,
+lo4,s04f07,p9,Car,6b63f7498ed8122f182132ed554af538b7c8a3f1dc99be6a6497a6565e58f0e1,,,,
+lo4,s04f07,p13,Car,6b63f7498ed8122f182132ed554af538b7c8a3f1dc99be6a6497a6565e58f0e1,,,,
+lo4,s05f09,p10,Car,6b63f7498ed8122f182132ed554af538b7c8a3f1dc99be6a6497a6565e58f0e1,,,,
+lo4,s05f09,p20,Car,6b63f7498ed8122f182132ed554af538b7c8a3f1dc99be6a6497a6565e58f0e1,,,,
+lo4,s05f09,p22,Car,6b63f7498ed8122f182132ed554af538b7c8a3f1dc99be6a6497a6565e58f0e1,,,,
+lo5,s01f18,p15,Car,4afe8210b17e032d0e3bb31556ceb209e95113f88e33df3f08ee2a3648bf7c9f,P3,E6,chinh,"pp_id 266; chấm theo số liệu nhãn: Car ngang 83°, cách trục ego 46,6 m, 11 điểm; Car ma ngoài đường (TK-3)"
+lo5,s01f18,p22,Cyclist,4afe8210b17e032d0e3bb31556ceb209e95113f88e33df3f08ee2a3648bf7c9f,P3,E6,chinh,"pp_id 3; P3 xem trên CVAT: cành cây, không phải người đạp xe (TK-2)"
+lo5,s01f40,p18,Car,4afe8210b17e032d0e3bb31556ceb209e95113f88e33df3f08ee2a3648bf7c9f,P3,E6,nang,"pp_id 491; chấm theo số liệu nhãn: tâm cách ego 0,5 m, box đè lên chính xe ego"
+lo5,s01f40,p22,Cyclist,4afe8210b17e032d0e3bb31556ceb209e95113f88e33df3f08ee2a3648bf7c9f,P3,OK,,"pp_id 817; chấm theo số liệu nhãn: 64 điểm, đáy +0,11 m, kích thước trong Bảng 4.3"
+lo5,s02f33,p4,Car,4afe8210b17e032d0e3bb31556ceb209e95113f88e33df3f08ee2a3648bf7c9f,P3,OK,,"pp_id 264; chấm theo số liệu nhãn: dọc trục ego, 330 điểm, đáy +0,11 m"
+lo5,s02f33,p19,Car,4afe8210b17e032d0e3bb31556ceb209e95113f88e33df3f08ee2a3648bf7c9f,P3,OK,,"pp_id 840; chấm theo số liệu nhãn: dọc trục ego, 87 điểm, đáy +0,26 m"
+lo5,s04f13,p3,Car,4afe8210b17e032d0e3bb31556ceb209e95113f88e33df3f08ee2a3648bf7c9f,P3,OK,,"pp_id 508; chấm theo số liệu nhãn: dọc trục ego, 71 điểm, đáy +0,01 m"
+lo5,s04f58,p4,Car,4afe8210b17e032d0e3bb31556ceb209e95113f88e33df3f08ee2a3648bf7c9f,P3,OK,,"pp_id 872; chấm theo số liệu nhãn: dọc trục ego, 2569 điểm, đáy +0,29 m"
+lo5,s05f19,p11,Car,4afe8210b17e032d0e3bb31556ceb209e95113f88e33df3f08ee2a3648bf7c9f,P3,E6,chinh,"pp_id 269; chấm theo số liệu nhãn: Car ngang 81°, cách trục ego 24 m, 16 điểm (TK-3)"
+lo5,s05f19,p27,Car,4afe8210b17e032d0e3bb31556ceb209e95113f88e33df3f08ee2a3648bf7c9f,P3,E6,chinh,"pp_id 58; P3 xem trên CVAT: cành cây, không có xe"
+lo6,s01f43,p1,Pedestrian,2f3a8890027669159eb96ae623008428d866127c98930c0a7804f554614281bc,P3,E6,chinh,"pp_id 578; P3 xem trên CVAT: cành cây, không phải người (TK-2)"
+lo6,s01f43,p16,Cyclist,2f3a8890027669159eb96ae623008428d866127c98930c0a7804f554614281bc,P3,E6,chinh,"pp_id 716; P3 xem trên CVAT: cành cây, không phải người đạp xe (TK-2)"
+lo6,s01f56,p7,Car,2f3a8890027669159eb96ae623008428d866127c98930c0a7804f554614281bc,P3,OK,,"pp_id 852; chấm theo số liệu nhãn: dọc trục ego, 1433 điểm, đáy +0,17 m sau dz"
+lo6,s01f56,p35,Car,2f3a8890027669159eb96ae623008428d866127c98930c0a7804f554614281bc,P3,OK,,"pp_id 163; chấm theo số liệu nhãn: dọc trục ego, 63 điểm, đáy 0,00 m sau dz"
+lo6,s03f57,p1,Car,2f3a8890027669159eb96ae623008428d866127c98930c0a7804f554614281bc,P3,E6,chinh,pp_id 39; chấm theo số liệu nhãn: ngay làn trước 18 m mà chỉ 4 điểm LiDAR
+lo6,s03f57,p24,Car,2f3a8890027669159eb96ae623008428d866127c98930c0a7804f554614281bc,P3,E6,chinh,"pp_id 91; chấm theo số liệu nhãn: Car chéo 49°, cách trục ego 27 m (TK-3)"
+lo6,s03f57,p26,Car,2f3a8890027669159eb96ae623008428d866127c98930c0a7804f554614281bc,P3,OK,,"pp_id 111; chấm theo số liệu nhãn: dọc trục ego, 30 điểm ở 28,7 m"
+lo6,s04f47,p13,Car,2f3a8890027669159eb96ae623008428d866127c98930c0a7804f554614281bc,P3,E6,chinh,"pp_id 924; chấm theo số liệu nhãn: chỉ 2 điểm LiDAR, đáy +0,63 m"
+lo6,s05f41,p3,Cyclist,2f3a8890027669159eb96ae623008428d866127c98930c0a7804f554614281bc,P3,E6,chinh,"pp_id 476; chấm theo số liệu nhãn: Cyclist đáy +1,08 m, ngang 75°; cây (TK-2)"
+lo6,s05f41,p12,Car,2f3a8890027669159eb96ae623008428d866127c98930c0a7804f554614281bc,P3,E6,chinh,"pp_id 595; chấm theo số liệu nhãn: Car ngang 88°, cách trục ego 11 m (TK-3)"
+lo6,s05f41,p17,Car,2f3a8890027669159eb96ae623008428d866127c98930c0a7804f554614281bc,P3,E6,chinh,"pp_id 523; chấm theo số liệu nhãn: Car ngang 78°, cách trục ego 17 m (TK-3)"

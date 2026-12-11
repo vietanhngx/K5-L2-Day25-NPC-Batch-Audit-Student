@@ -1,0 +1,41 @@
+{
+  "group": "PAT",
+  "lots": {
+    "lo5": {
+      "flag": false,
+      "type": "L-NONE",
+      "scope": "",
+      "fix": {
+        "drop": [
+          "s02f33:p18",
+          "s01f40:p29",
+          "s05f19:p7",
+          "s01f18:p21",
+          "s05f19:p31",
+          "s02f33:p4"
+        ]
+      },
+      "evidence": "cờ L-Z/L-SIZE Pedestrian (+0,494 m, n=10) do 6 box ma trên cành cây, mở 6/6 xác nhận; xóa xong L-NONE; Car +0,143 m, Cyclist +0,026 m như các lô khác; QC E6 5/10 là lỗi model (TK-2, TK-3)",
+      "verdict": "Release",
+      "root_cause": "model",
+      "opened": 6,
+      "final_file": "lo5_fixed.json"
+    },
+    "lo6": {
+      "flag": true,
+      "type": "L-Z",
+      "scope": "Car, Cyclist, Pedestrian",
+      "fix": {
+        "dz": -0.45,
+        "drop": [
+          "s03f57:p24"
+        ]
+      },
+      "evidence": "median base - ground Car +0,518 m (n=117), Cyclist +0,555 m (n=56) so với +0,079 / +0,116 m ở 5 lô kia; soi 3 Car: cả 3 lơ lửng ~0,5 m; sau dz -0,45: Car +0,068, Cyclist +0,105 m; QC E6 8/11 là lỗi model (TK-2, TK-3)",
+      "verdict": "Release",
+      "root_cause": "quy trình",
+      "opened": 5,
+      "final_file": "lo6_fixed.json"
+    }
+  }
+}
