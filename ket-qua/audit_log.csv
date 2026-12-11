@@ -1,1 +1,9 @@
 lot,frame,box_id,class,pass,reviewer,opened,code,level,scope,fixed,note
+lo3,s01f33,p23,Cyclist,2,P2,Y,E4,chinh,box,N,"pp_id 802: xem camera chỉ có xe không có người, gán nhầm Cyclist"
+lo3,s03f14,p17,Cyclist,2,P2,Y,E1,chinh,box,N,"pp_id 101: Lệch 177,07° · Car #36 cách 5,73 m"
+lo3,s03f45,p3,Cyclist,2,P2,Y,E6,nang,box,N,"pp_id 957: xem camera là box ma, không có Cyclist"
+lo4,s03f52,p6,Cyclist,2,P2,Y,E6,nang,box,N,"pp_id 432: Lệch 156,72° · Car #87 cách 7,33 m; xem camera là box ma, không có Cyclist"
+lo4,s02f06,p18,Car,2,P2,Y,E6,nang,box,N,"pp_id 427 (score 0.38): xem camera là box ma, không có xe thật; kích thước 3.24x1.4x1.23 m"
+lo4,s02f27,p17,Car,2,P2,Y,E3,nhe,box,N,"pp_id 996: Rộng 1,61 m (chuẩn 1,7–2,1) · Cao 1,25 m (chuẩn 1,4–2,1)"
+lo4,s04f07,p16,Car,3,P2,Y,OK,,box,Y,"Xác minh sau sửa: hộp khớp điểm xe"
+lo4,s04f27,p5,Car,3,P2,Y,OK,,box,Y,"Xác minh sau sửa: hộp khớp điểm xe"

@@ -1,1 +1,2 @@
 lot,scope,class,param,value,reason,n_boxes,before,after,rechecked
+lo4,class,Car,scale-l/w/h+keep-base,1.16,"L-SIZE: Car bị co nhỏ (0% trong Bảng 4.3, pp_id 996 hụt kích thước)",135,"3.54x1.49x1.27m (0%)","4.11x1.72x1.48m (53%)","s04f07:p16, s04f27:p5"
