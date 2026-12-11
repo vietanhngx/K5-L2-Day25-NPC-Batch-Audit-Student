@@ -1,1 +1,3 @@
 lot,scope,class,param,value,reason,n_boxes,before,after,rechecked
+lo6,ca-lo,tất cả,dz,-0.45,"L-Z: cả 3 class cao hơn đất ~0,5 m, 3/3 box mở xác nhận; -0,45 đưa Car/Cyclist về mức 5 lô kia (thử -0,40/-0,45/-0,50/-0,55)",192,"ground_delta Car +0,518, Cyclist +0,555, Ped +0,873","ground_delta Car +0,068, Cyclist +0,105, Ped +0,423 (5 lô kia: Car +0,079, Cyclist +0,116)",
+lo5,le,Pedestrian,drop,s02f33:p18 s01f40:p29 s05f19:p7,"E6 box ma trên cành cây, 3/3 box mở xác nhận",3,"Ped n=10, ground_delta +0,494, trong Bảng 4.3 0,20, cờ L-Z + L-SIZE","Ped n=7, trong Bảng 4.3 0,286, hết cờ L-Z, còn L-SIZE",

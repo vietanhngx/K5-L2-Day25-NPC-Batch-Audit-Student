@@ -1,1 +1,7 @@
 lot,frame,box_id,class,pass,reviewer,opened,code,level,scope,fixed,note
+lo6,s05f41,p5,Car,2,P3,Y,E2,chinh,ca-lo,Y,"đáy lơ lửng ~0,5 m trên mặt đường (script +1,51 m); xe thật, đầu xe đúng; pp_id 311"
+lo6,s01f43,p10,Car,2,P3,Y,E2,chinh,ca-lo,Y,"đáy lơ lửng ~0,5 m (script +0,53 m, gần trung vị); xe thật, đầu xe đúng; pp_id 185"
+lo6,s02f34,p7,Car,2,P3,Y,E2,chinh,ca-lo,Y,"đáy lơ lửng ~0,5 m (script +0,52 m, frame khác); xe thật, đầu xe đúng; pp_id 253"
+lo5,s02f33,p18,Pedestrian,2,P3,Y,E6,chinh,le,Y,"box ma: cành cây, không phải người (script đáy +1,06 m); pp_id 124"
+lo5,s01f40,p29,Pedestrian,2,P3,Y,E6,chinh,le,Y,"box ma: cành cây, không phải người (script đáy +0,45 m); pp_id 634"
+lo5,s05f19,p7,Pedestrian,2,P3,Y,E6,chinh,le,Y,"box ma: cành cây, không phải người (script đáy +0,86 m, dài 1,21 m); pp_id 885"
