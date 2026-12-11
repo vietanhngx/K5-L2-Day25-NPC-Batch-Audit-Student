@@ -5,3 +5,8 @@ lo6,s02f34,p7,Car,2,P3,Y,E2,chinh,ca-lo,Y,"đáy lơ lửng ~0,5 m (script +0,52
 lo5,s02f33,p18,Pedestrian,2,P3,Y,E6,chinh,le,Y,"box ma: cành cây, không phải người (script đáy +1,06 m); pp_id 124"
 lo5,s01f40,p29,Pedestrian,2,P3,Y,E6,chinh,le,Y,"box ma: cành cây, không phải người (script đáy +0,45 m); pp_id 634"
 lo5,s05f19,p7,Pedestrian,2,P3,Y,E6,chinh,le,Y,"box ma: cành cây, không phải người (script đáy +0,86 m, dài 1,21 m); pp_id 885"
+lo6,s04f47,p17,Car,3,P3,Y,E7,chinh,le,N,"xác minh sau dz: box lệch sang trái thân xe (<5 điểm LiDAR trong box); lỗi lẻ, ghi phiếu; theo trục chung lo6 Car dx -0,21 dy -0,10 m như các lô sạch nên không phải L-XY cả lô; pp_id 828"
+lo6,s03f57,p24,Cyclist,3,P3,Y,E6,chinh,le,Y,"xác minh sau dz: không có người đạp xe, chỉ là cành cây → box ma, đã xoá; pp_id 207"
+lo5,s01f18,p21,Pedestrian,3,P3,Y,E6,chinh,le,Y,"cành cây, không phải người (đáy +0,74 m); đã xoá; pp_id 487"
+lo5,s05f19,p31,Pedestrian,3,P3,Y,E6,chinh,le,Y,"cành cây, không phải người (đáy +0,74 m); đã xoá; pp_id 754"
+lo5,s02f33,p4,Pedestrian,3,P3,Y,E6,chinh,le,Y,"cành cây, không phải người (đáy +0,54 m); đã xoá; pp_id 611"
