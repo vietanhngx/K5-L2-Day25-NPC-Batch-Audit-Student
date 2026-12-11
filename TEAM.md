@@ -11,7 +11,9 @@ Mỗi người một dòng. Giữ nguyên cột MSSV vì `labkit` đối chiếu
 
 | MSSV | Họ và tên | Mã vai | Phần việc |
 | --- | --- | --- | --- |
-| | | | |
+| | Tùng | P1 | Hướng dẫn + QC: `audit_plan.md`, luật quyết định, nguyên nhân gốc, `qc.csv`, `decision.md`, `diagnosis.json`; giữ máy chung (đủ 6 lô); CVAT task lo1, lo2 |
+| | Việt Anh | P2 | Script: `batch_checks.py`, `batch_report.json`, `script_note.md`, chạy `fix_lot.py`, `lo<n>_fixed.json`, `batch_report_sau_sua.json`; CVAT task lo3, lo4 |
+| | Chu Thiên Phú | P3 | Nhật ký: `prelabel_report.md`, `audit_log.csv`, `fix_log.csv`, đếm ngân sách 40 lượt, `model_defect_report.md`, ≥ 3 phiếu `TK-*.md`; nhắc giờ, slide; CVAT task lo5, lo6 |
 
 ## Chia vòng
 
@@ -41,10 +43,10 @@ Mỗi người một dòng. Giữ nguyên cột MSSV vì `labkit` đối chiếu
 
 | Vai trò | Thành viên |
 | --- | --- |
-| Phụ trách hướng dẫn: kế hoạch, mã lỗi, luật quyết định, nguyên nhân gốc | |
-| Phụ trách script: `batch_checks.py`, `fix_lot.py` | |
-| Phụ trách nhật ký: nhật ký mở box và sửa, ngân sách, báo cáo lỗi model, phiếu lỗi | |
-| Phụ trách QC: QC ≥ 60 box, `qc.csv`, `decision.md` | |
-| Thành viên thứ 5: nhắc giờ, đổi vòng, tên tệp, slide | |
+| Phụ trách hướng dẫn: kế hoạch, mã lỗi, luật quyết định, nguyên nhân gốc | P1 |
+| Phụ trách script: `batch_checks.py`, `fix_lot.py` | P2 |
+| Phụ trách nhật ký: nhật ký mở box và sửa, ngân sách, báo cáo lỗi model, phiếu lỗi | P3 |
+| Phụ trách QC: QC ≥ 60 box, `qc.csv`, `decision.md` | P1 |
+| Thành viên thứ 5: nhắc giờ, đổi vòng, tên tệp, slide | P3 (nhóm 3 người, không có P5) |
 
 Làm lô nào thì ngồi máy giữ task của lô đó; máy chung giữ đủ 6 lô (xem [RULES](RULES.md)). Mỗi người ghi một quyết định mình đã đổi sau khi mở box, đưa vào slide 4.
