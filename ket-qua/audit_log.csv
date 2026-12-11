@@ -18,3 +18,7 @@ lo4,s02f06,p18,Car,2,P2,Y,E6,nang,box,N,"pp_id 427 (score 0.38): xem camera là 
 lo4,s02f27,p17,Car,2,P2,Y,E3,nhe,box,N,"pp_id 996: Rộng 1,61 m (chuẩn 1,7–2,1) · Cao 1,25 m (chuẩn 1,4–2,1)"
 lo4,s04f07,p16,Car,3,P2,Y,OK,,box,Y,"Xác minh sau sửa: hộp khớp điểm xe"
 lo4,s04f27,p5,Car,3,P2,Y,OK,,box,Y,"Xác minh sau sửa: hộp khớp điểm xe"
+lo1,s01f59,p21,Car,2,P1,Y,E1,chinh,box,N,"pp_id 447: P1 xoay 180° trong CVAT job 69 (lệch yaw 179°), ghi lại từ bản xuất job lúc 19:54; job 69 bị bỏ vì sửa quá tay nên tệp cuối giữ pre-label"
+lo1,s01f59,p27,Car,2,P1,Y,E1,chinh,box,N,"pp_id 573: P1 xoay 180° trong CVAT job 69 (lệch yaw 177°), ghi lại từ bản xuất job lúc 19:54"
+lo1,s03f49,p35,Car,2,P1,Y,E1,chinh,box,N,"pp_id 140: P1 xoay 180° trong CVAT job 69 (lệch yaw 177°), ghi lại từ bản xuất job lúc 19:54"
+lo1,s04f15,p13,Car,2,P1,Y,E1,chinh,box,N,"pp_id 678 (score 0,66): P1 xoay 180° trong CVAT job 69 (lệch yaw 179°), ghi lại từ bản xuất job lúc 19:54"

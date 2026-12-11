@@ -6,10 +6,10 @@
       "type": "L-NONE",
       "scope": "",
       "fix": {},
-      "evidence": "Cờ L-Z chỉ do Cyclist: base -1,183 so với REF -1,56 (n=69), nhưng so với mặt đất chỉ +0,209 m (< 0,25). Cyclist nổi tập trung ở cảnh s03 (+0,45) và s05 (+0,49); cảnh s03 ở lo3 (+0,36) và lo4 (+0,41) cũng nổi như vậy, nên lỗi theo cảnh của model chứ không riêng lô. P1 xem trên CVAT: phần dưới bị che, LiDAR chỉ thấy phần trên nên box ôm theo phần trên. Car như các lô khác: +0,068 m so với đất (n=141). QC 11 box: 4 E2 lệch hai chiều (1 chìm -0,46, 3 nổi +0,92…+1,72, trong đó 2 Car có thể là box ma trên cây như TK-2) và 2 E6 (Car ngang TK-3, box đè xe ego); không có độ lệch chung nào cùng dấu.",
+      "evidence": "Cờ L-Z chỉ do Cyclist: base -1,183 so với REF -1,56 (n=69), nhưng so với mặt đất chỉ +0,209 m (< 0,25). Cyclist nổi tập trung ở cảnh s03 (+0,45) và s05 (+0,49); cảnh s03 ở lo3 (+0,36) và lo4 (+0,41) cũng nổi như vậy, nên lỗi theo cảnh của model chứ không riêng lô. P1 xem trên CVAT: phần dưới bị che, LiDAR chỉ thấy phần trên nên box ôm theo phần trên. Car như các lô khác: +0,068 m so với đất (n=141). QC 11 box: 4 E2 lệch hai chiều (1 chìm -0,46, 3 nổi +0,92…+1,72, trong đó 2 Car có thể là box ma trên cây như TK-2) và 2 E6 (Car ngang TK-3, box đè xe ego); không có độ lệch chung nào cùng dấu. P1 sửa tay lo1 trong CVAT job 69: 4 Car ngược đầu (E1, 4/141 Car, lỗi lẻ; `audit_log.csv`). Bản job bị bỏ vì xóa quá tay 152/220 box, nên tệp cuối giữ pre-label.",
       "verdict": "Release",
       "root_cause": "model",
-      "opened": 0,
+      "opened": 4,
       "final_file": ""
     },
     "lo2": {
