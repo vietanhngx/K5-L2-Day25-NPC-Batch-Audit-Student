@@ -1,6 +1,50 @@
 {
   "group": "PAT",
   "lots": {
+    "lo1": {
+      "flag": false,
+      "type": "L-NONE",
+      "scope": "",
+      "fix": {},
+      "evidence": "Cờ L-Z chỉ do Cyclist: base -1,183 so với REF -1,56 (n=69), nhưng so với mặt đất chỉ +0,209 m (< 0,25). Cyclist nổi tập trung ở cảnh s03 (+0,45) và s05 (+0,49); cảnh s03 ở lo3 (+0,36) và lo4 (+0,41) cũng nổi như vậy, nên lỗi theo cảnh của model chứ không riêng lô. P1 xem trên CVAT: phần dưới bị che, LiDAR chỉ thấy phần trên nên box ôm theo phần trên. Car như các lô khác: +0,068 m so với đất (n=141). QC 11 box: 4 E2 lệch hai chiều (1 chìm -0,46, 3 nổi +0,92…+1,72, trong đó 2 Car có thể là box ma trên cây như TK-2) và 2 E6 (Car ngang TK-3, box đè xe ego); không có độ lệch chung nào cùng dấu.",
+      "verdict": "Release",
+      "root_cause": "model",
+      "opened": 0,
+      "final_file": ""
+    },
+    "lo2": {
+      "flag": false,
+      "type": "L-NONE",
+      "scope": "",
+      "fix": {},
+      "evidence": "Script không bật luật lô nào. Car +0,079 m so với đất (n=61), base -1,753 (REF -1,74); chỉ 2/61 Car ngang (3%, các lô khác 24–33%); 3 cặp Cyclist–Car nên không đủ xét L-YAW. QC 10 box: 9 OK, 1 E2 (s03f33:p7).",
+      "verdict": "Release",
+      "root_cause": "",
+      "opened": 0,
+      "final_file": ""
+    },
+    "lo3": {
+      "flag": false,
+      "type": "L-NONE",
+      "scope": "",
+      "fix": {},
+      "evidence": "L-YAW: 7/17 = 41% Cyclist ngược > 135° so với Car gần nhất, gần bằng lo6 (10/26 = 38,5%), còn lo1 26%; giống cách nhóm xét lo6, đây không phải lỗi riêng lô. Chưa xem camera. L-Z chỉ do Pedestrian n=7 (base -1,73 nhưng +0,005 m so với đất), là báo nhầm. Car +0,049 m so với đất (n=138), kích thước 4,02 × 1,74 × 1,50 m. QC 10 box: 4 E6 là Car ngang ngoài đường (lỗi model ở mọi lô, TK-3; lo3 có 45/138 = 33% Car ngang) và 1 E2 Cyclist +0,63 m.",
+      "verdict": "Release",
+      "root_cause": "model",
+      "opened": 0,
+      "final_file": ""
+    },
+    "lo4": {
+      "flag": true,
+      "type": "L-SIZE",
+      "scope": "Car",
+      "fix": {},
+      "evidence": "Car co đều khoảng 15% cả ba chiều: trung vị 3,54 × 1,49 × 1,27 m, 0% Car trong Bảng 4.3 (n=135), trong khi 5 lô còn lại là 3,99–4,39 × 1,72–1,83 × 1,49–1,56 m với 51–69% trong bảng. Cyclist (1,90 × 0,68 × 1,77) và Pedestrian bình thường, nên chỉ Car của lô này bị thu nhỏ. Nhóm không sửa nên báo cáo sau sửa vẫn cảnh báo L-SIZE với inside_4_3_car = 0,0. QC 8 box: 2 E6 (Car ngang, Car 0 điểm), không có E3 vì QC dùng ngưỡng Bảng 4.3 ±15%, tức cận dưới chiều dài là 3,23 m. Cờ L-Z do Cyclist +0,213 m, cùng kiểu lo1 ở cảnh s03.",
+      "verdict": "Rework",
+      "root_cause": "quy trình",
+      "opened": 0,
+      "final_file": ""
+    },
     "lo5": {
       "flag": false,
       "type": "L-NONE",

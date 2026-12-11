@@ -1,43 +1,43 @@
 lot,frame,box_id,class,lot_sha256,reviewer,code,level,note
-lo1,s01f29,p25,Car,47a90499516b967dd838e821dadf8454bf27f5a3c487297a8589b0e00b5cddec,,,,
-lo1,s01f59,p34,Car,47a90499516b967dd838e821dadf8454bf27f5a3c487297a8589b0e00b5cddec,,,,
-lo1,s03f21,p3,Car,47a90499516b967dd838e821dadf8454bf27f5a3c487297a8589b0e00b5cddec,,,,
-lo1,s03f21,p13,Car,47a90499516b967dd838e821dadf8454bf27f5a3c487297a8589b0e00b5cddec,,,,
-lo1,s05f39,p17,Car,47a90499516b967dd838e821dadf8454bf27f5a3c487297a8589b0e00b5cddec,,,,
-lo1,s05f39,p18,Car,47a90499516b967dd838e821dadf8454bf27f5a3c487297a8589b0e00b5cddec,,,,
-lo1,s05f39,p19,Car,47a90499516b967dd838e821dadf8454bf27f5a3c487297a8589b0e00b5cddec,,,,
-lo1,s05f39,p20,Cyclist,47a90499516b967dd838e821dadf8454bf27f5a3c487297a8589b0e00b5cddec,,,,
-lo1,s05f39,p21,Car,47a90499516b967dd838e821dadf8454bf27f5a3c487297a8589b0e00b5cddec,,,,
-lo1,s05f39,p29,Car,47a90499516b967dd838e821dadf8454bf27f5a3c487297a8589b0e00b5cddec,,,,
-lo1,s05f39,p33,Car,47a90499516b967dd838e821dadf8454bf27f5a3c487297a8589b0e00b5cddec,,,,
-lo2,s01f05,p17,Pedestrian,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,,,,
-lo2,s01f05,p21,Pedestrian,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,,,,
-lo2,s01f44,p4,Car,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,,,,
-lo2,s01f44,p16,Cyclist,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,,,,
-lo2,s01f44,p28,Pedestrian,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,,,,
-lo2,s03f33,p7,Car,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,,,,
-lo2,s03f33,p12,Cyclist,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,,,,
-lo2,s04f12,p12,Truck,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,,,,
-lo2,s04f12,p16,Cyclist,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,,,,
-lo2,s05f28,p18,Cyclist,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,,,,
-lo3,s01f33,p19,Car,5102216d5d23b1096c1a4f179e0ddb58ac0099450f2f0d5f3b1a5861e8867a18,,,,
-lo3,s01f33,p24,Car,5102216d5d23b1096c1a4f179e0ddb58ac0099450f2f0d5f3b1a5861e8867a18,,,,
-lo3,s03f14,p25,Cyclist,5102216d5d23b1096c1a4f179e0ddb58ac0099450f2f0d5f3b1a5861e8867a18,,,,
-lo3,s03f45,p10,Cyclist,5102216d5d23b1096c1a4f179e0ddb58ac0099450f2f0d5f3b1a5861e8867a18,,,,
-lo3,s03f45,p26,Car,5102216d5d23b1096c1a4f179e0ddb58ac0099450f2f0d5f3b1a5861e8867a18,,,,
-lo3,s04f59,p10,Car,5102216d5d23b1096c1a4f179e0ddb58ac0099450f2f0d5f3b1a5861e8867a18,,,,
-lo3,s05f24,p5,Car,5102216d5d23b1096c1a4f179e0ddb58ac0099450f2f0d5f3b1a5861e8867a18,,,,
-lo3,s05f24,p9,Cyclist,5102216d5d23b1096c1a4f179e0ddb58ac0099450f2f0d5f3b1a5861e8867a18,,,,
-lo3,s05f24,p15,Car,5102216d5d23b1096c1a4f179e0ddb58ac0099450f2f0d5f3b1a5861e8867a18,,,,
-lo3,s05f24,p34,Car,5102216d5d23b1096c1a4f179e0ddb58ac0099450f2f0d5f3b1a5861e8867a18,,,,
-lo4,s02f27,p26,Car,6b63f7498ed8122f182132ed554af538b7c8a3f1dc99be6a6497a6565e58f0e1,,,,
-lo4,s03f52,p1,Car,6b63f7498ed8122f182132ed554af538b7c8a3f1dc99be6a6497a6565e58f0e1,,,,
-lo4,s03f52,p31,Car,6b63f7498ed8122f182132ed554af538b7c8a3f1dc99be6a6497a6565e58f0e1,,,,
-lo4,s04f07,p9,Car,6b63f7498ed8122f182132ed554af538b7c8a3f1dc99be6a6497a6565e58f0e1,,,,
-lo4,s04f07,p13,Car,6b63f7498ed8122f182132ed554af538b7c8a3f1dc99be6a6497a6565e58f0e1,,,,
-lo4,s05f09,p10,Car,6b63f7498ed8122f182132ed554af538b7c8a3f1dc99be6a6497a6565e58f0e1,,,,
-lo4,s05f09,p20,Car,6b63f7498ed8122f182132ed554af538b7c8a3f1dc99be6a6497a6565e58f0e1,,,,
-lo4,s05f09,p22,Car,6b63f7498ed8122f182132ed554af538b7c8a3f1dc99be6a6497a6565e58f0e1,,,,
+lo1,s01f29,p25,Car,47a90499516b967dd838e821dadf8454bf27f5a3c487297a8589b0e00b5cddec,P1,E2,chinh,"pp_id 715; chấm theo số liệu nhãn: đáy -0,46 m so với đất, +0,41 m so với REF; box chìm dưới mặt đất, chưa xem camera"
+lo1,s01f59,p34,Car,47a90499516b967dd838e821dadf8454bf27f5a3c487297a8589b0e00b5cddec,P1,OK,,"pp_id 534; chấm theo số liệu nhãn: dọc trục ego, 27 điểm, cách ego 20,0 m, đáy +0,36 m so với đất, kích thước trong Bảng 4,3"
+lo1,s03f21,p3,Car,47a90499516b967dd838e821dadf8454bf27f5a3c487297a8589b0e00b5cddec,P1,E6,chinh,"pp_id 247; chấm theo số liệu nhãn: Car ngang 79°, cách trục ego 23,4 m, 8 điểm (TK-3)"
+lo1,s03f21,p13,Car,47a90499516b967dd838e821dadf8454bf27f5a3c487297a8589b0e00b5cddec,P1,OK,,"pp_id 394; chấm theo số liệu nhãn: dọc trục ego, 13 điểm, cách ego 42,6 m, đáy +0,19 m so với đất, kích thước trong Bảng 4,3"
+lo1,s05f39,p17,Car,47a90499516b967dd838e821dadf8454bf27f5a3c487297a8589b0e00b5cddec,P1,OK,,"pp_id 196; chấm theo số liệu nhãn: dọc trục ego, 57 điểm, cách ego 28,5 m, đáy -0,33 m so với đất, kích thước trong Bảng 4,3"
+lo1,s05f39,p18,Car,47a90499516b967dd838e821dadf8454bf27f5a3c487297a8589b0e00b5cddec,P1,E6,nang,"pp_id 299; chấm theo số liệu nhãn: tâm cách ego 0,9 m, box đè lên chính xe ego"
+lo1,s05f39,p19,Car,47a90499516b967dd838e821dadf8454bf27f5a3c487297a8589b0e00b5cddec,P1,OK,,"pp_id 285; chấm theo số liệu nhãn: dọc trục ego, 32 điểm, cách ego 25,5 m, đáy -0,30 m so với đất, kích thước trong Bảng 4,3"
+lo1,s05f39,p20,Cyclist,47a90499516b967dd838e821dadf8454bf27f5a3c487297a8589b0e00b5cddec,P1,E2,nang,"pp_id 911; chấm theo số liệu nhãn: đáy +0,92 m so với đất, +0,26 m so với REF; lo1: P1 thấy trên CVAT phần dưới bị che, box ôm phần trên"
+lo1,s05f39,p21,Car,47a90499516b967dd838e821dadf8454bf27f5a3c487297a8589b0e00b5cddec,P1,E2,nang,"pp_id 901; chấm theo số liệu nhãn: đáy +1,72 m so với đất, +1,71 m so với REF; có thể là box ma trên cây (TK-2), chưa xem camera"
+lo1,s05f39,p29,Car,47a90499516b967dd838e821dadf8454bf27f5a3c487297a8589b0e00b5cddec,P1,OK,,"pp_id 650; chấm theo số liệu nhãn: dọc trục ego, 139 điểm, cách ego 14,4 m, đáy +0,07 m so với đất, kích thước trong Bảng 4,3"
+lo1,s05f39,p33,Car,47a90499516b967dd838e821dadf8454bf27f5a3c487297a8589b0e00b5cddec,P1,E2,nang,"pp_id 987; chấm theo số liệu nhãn: đáy +0,97 m so với đất, +0,92 m so với REF; có thể là box ma trên cây (TK-2), chưa xem camera"
+lo2,s01f05,p17,Pedestrian,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,P1,OK,,"pp_id –; chấm theo số liệu nhãn: 17 điểm, cách ego 37,8 m, đáy +0,02 m so với đất, kích thước trong Bảng 4,3"
+lo2,s01f05,p21,Pedestrian,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,P1,OK,,"pp_id –; chấm theo số liệu nhãn: 22 điểm, cách ego 41,5 m, đáy +0,17 m so với đất, kích thước trong Bảng 4,3"
+lo2,s01f44,p4,Car,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,P1,OK,,"pp_id –; chấm theo số liệu nhãn: dọc trục ego, 19 điểm, cách ego 21,4 m, đáy +0,06 m so với đất, kích thước trong Bảng 4,3"
+lo2,s01f44,p16,Cyclist,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,P1,OK,,"pp_id –; chấm theo số liệu nhãn: 96 điểm, cách ego 19,8 m, đáy +0,17 m so với đất, kích thước trong Bảng 4,3"
+lo2,s01f44,p28,Pedestrian,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,P1,OK,,"pp_id –; chấm theo số liệu nhãn: 136 điểm, cách ego 13,6 m, đáy +0,18 m so với đất, kích thước trong Bảng 4,3"
+lo2,s03f33,p7,Car,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,P1,E2,chinh,"pp_id –; chấm theo số liệu nhãn: đáy -0,40 m so với đất, +1,63 m so với REF; box chìm dưới mặt đất, chưa xem camera"
+lo2,s03f33,p12,Cyclist,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,P1,OK,,"pp_id –; chấm theo số liệu nhãn: 138 điểm, cách ego 18,6 m, đáy +0,03 m so với đất, kích thước trong Bảng 4,3"
+lo2,s04f12,p12,Truck,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,P1,OK,,"pp_id –; chấm theo số liệu nhãn: 148 điểm, cách ego 31,1 m, đáy NA m so với đất, kích thước trong Bảng 4,3"
+lo2,s04f12,p16,Cyclist,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,P1,OK,,"pp_id –; chấm theo số liệu nhãn: 34 điểm, cách ego 39,6 m, đáy +0,20 m so với đất, kích thước trong Bảng 4,3"
+lo2,s05f28,p18,Cyclist,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,P1,OK,,"pp_id –; chấm theo số liệu nhãn: 32 điểm, cách ego 42,8 m, đáy +0,16 m so với đất, kích thước trong Bảng 4,3"
+lo3,s01f33,p19,Car,5102216d5d23b1096c1a4f179e0ddb58ac0099450f2f0d5f3b1a5861e8867a18,P1,E6,chinh,"pp_id 38; chấm theo số liệu nhãn: Car ngang 81°, cách trục ego 32,8 m, 23 điểm (TK-3)"
+lo3,s01f33,p24,Car,5102216d5d23b1096c1a4f179e0ddb58ac0099450f2f0d5f3b1a5861e8867a18,P1,E6,chinh,"pp_id 44; chấm theo số liệu nhãn: Car ngang 89°, cách trục ego 14,5 m, 46 điểm (TK-3)"
+lo3,s03f14,p25,Cyclist,5102216d5d23b1096c1a4f179e0ddb58ac0099450f2f0d5f3b1a5861e8867a18,P1,OK,,"pp_id 787; chấm theo số liệu nhãn: 75 điểm, cách ego 26,6 m, đáy +0,28 m so với đất, kích thước trong Bảng 4,3"
+lo3,s03f45,p10,Cyclist,5102216d5d23b1096c1a4f179e0ddb58ac0099450f2f0d5f3b1a5861e8867a18,P1,E2,nang,"pp_id 149; chấm theo số liệu nhãn: đáy +0,63 m so với đất, +0,48 m so với REF; có thể là box ma trên cây (TK-2), chưa xem camera"
+lo3,s03f45,p26,Car,5102216d5d23b1096c1a4f179e0ddb58ac0099450f2f0d5f3b1a5861e8867a18,P1,OK,,"pp_id 554; chấm theo số liệu nhãn: dọc trục ego, 1059 điểm, cách ego 9,1 m, đáy +0,05 m so với đất, kích thước trong Bảng 4,3"
+lo3,s04f59,p10,Car,5102216d5d23b1096c1a4f179e0ddb58ac0099450f2f0d5f3b1a5861e8867a18,P1,OK,,"pp_id 290; chấm theo số liệu nhãn: dọc trục ego, 67 điểm, cách ego 43,1 m, đáy -0,00 m so với đất, kích thước trong Bảng 4,3"
+lo3,s05f24,p5,Car,5102216d5d23b1096c1a4f179e0ddb58ac0099450f2f0d5f3b1a5861e8867a18,P1,OK,,"pp_id 690; chấm theo số liệu nhãn: dọc trục ego, 316 điểm, cách ego 20,3 m, đáy +0,08 m so với đất, kích thước trong Bảng 4,3"
+lo3,s05f24,p9,Cyclist,5102216d5d23b1096c1a4f179e0ddb58ac0099450f2f0d5f3b1a5861e8867a18,P1,OK,,"pp_id 483; chấm theo số liệu nhãn: 297 điểm, cách ego 13,4 m, đáy -0,07 m so với đất, kích thước trong Bảng 4,3"
+lo3,s05f24,p15,Car,5102216d5d23b1096c1a4f179e0ddb58ac0099450f2f0d5f3b1a5861e8867a18,P1,E6,chinh,"pp_id 252; chấm theo số liệu nhãn: Car ngang 87°, cách trục ego 16,5 m, 292 điểm (TK-3)"
+lo3,s05f24,p34,Car,5102216d5d23b1096c1a4f179e0ddb58ac0099450f2f0d5f3b1a5861e8867a18,P1,E6,chinh,"pp_id 604; chấm theo số liệu nhãn: Car ngang 85°, cách trục ego 22,5 m, 87 điểm (TK-3)"
+lo4,s02f27,p26,Car,6b63f7498ed8122f182132ed554af538b7c8a3f1dc99be6a6497a6565e58f0e1,P1,E6,chinh,"pp_id 973; chấm theo số liệu nhãn: chỉ 0 điểm LiDAR ở 43,1 m"
+lo4,s03f52,p1,Car,6b63f7498ed8122f182132ed554af538b7c8a3f1dc99be6a6497a6565e58f0e1,P1,E6,chinh,"pp_id 367; chấm theo số liệu nhãn: Car ngang 77°, cách trục ego 20,0 m, 9 điểm (TK-3)"
+lo4,s03f52,p31,Car,6b63f7498ed8122f182132ed554af538b7c8a3f1dc99be6a6497a6565e58f0e1,P1,OK,,"pp_id 638; chấm theo số liệu nhãn: dọc trục ego, 832 điểm, cách ego 6,7 m, đáy +0,20 m so với đất, kích thước trong Bảng 4,3"
+lo4,s04f07,p9,Car,6b63f7498ed8122f182132ed554af538b7c8a3f1dc99be6a6497a6565e58f0e1,P1,OK,,"pp_id 579; chấm theo số liệu nhãn: dọc trục ego, 93 điểm, cách ego 24,6 m, đáy +0,11 m so với đất, kích thước trong Bảng 4,3"
+lo4,s04f07,p13,Car,6b63f7498ed8122f182132ed554af538b7c8a3f1dc99be6a6497a6565e58f0e1,P1,OK,,"pp_id 725; chấm theo số liệu nhãn: dọc trục ego, 119 điểm, cách ego 24,2 m, đáy -0,14 m so với đất, kích thước trong Bảng 4,3"
+lo4,s05f09,p10,Car,6b63f7498ed8122f182132ed554af538b7c8a3f1dc99be6a6497a6565e58f0e1,P1,OK,,"pp_id 775; chấm theo số liệu nhãn: dọc trục ego, 40 điểm, cách ego 32,3 m, đáy +0,05 m so với đất, kích thước trong Bảng 4,3"
+lo4,s05f09,p20,Car,6b63f7498ed8122f182132ed554af538b7c8a3f1dc99be6a6497a6565e58f0e1,P1,OK,,"pp_id 889; chấm theo số liệu nhãn: dọc trục ego, 64 điểm, cách ego 32,5 m, đáy +0,15 m so với đất, kích thước trong Bảng 4,3"
+lo4,s05f09,p22,Car,6b63f7498ed8122f182132ed554af538b7c8a3f1dc99be6a6497a6565e58f0e1,P1,OK,,"pp_id 27; chấm theo số liệu nhãn: dọc trục ego, 47 điểm, cách ego 27,0 m, đáy +0,04 m so với đất, kích thước trong Bảng 4,3"
 lo5,s01f18,p15,Car,4afe8210b17e032d0e3bb31556ceb209e95113f88e33df3f08ee2a3648bf7c9f,P3,E6,chinh,"pp_id 266; chấm theo số liệu nhãn: Car ngang 83°, cách trục ego 46,6 m, 11 điểm; Car ma ngoài đường (TK-3)"
 lo5,s01f18,p22,Cyclist,4afe8210b17e032d0e3bb31556ceb209e95113f88e33df3f08ee2a3648bf7c9f,P3,E6,chinh,"pp_id 3; P3 xem trên CVAT: cành cây, không phải người đạp xe (TK-2)"
 lo5,s01f40,p18,Car,4afe8210b17e032d0e3bb31556ceb209e95113f88e33df3f08ee2a3648bf7c9f,P3,E6,nang,"pp_id 491; chấm theo số liệu nhãn: tâm cách ego 0,5 m, box đè lên chính xe ego"
