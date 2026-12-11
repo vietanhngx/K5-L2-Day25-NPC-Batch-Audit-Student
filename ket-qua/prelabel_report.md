@@ -1,27 +1,31 @@
-# Pre-label có tiết kiệm công không · Nhóm <mã>
+# Pre-label có tiết kiệm công không · Nhóm PAT
 
-Frame Day 24 đã đo: <sSSfII> · bản CSV sau khi sửa: `<tệp>` · lệnh: `python scripts/prelabel.py cost …`
+Frame Day 24 đã đo: s04f19 (lát L3 của Day 24, không thuộc 6 lô hôm nay) · bản CSV sau khi sửa: `local/t1_final.csv` · bản Day 24 v1: `local/day24_v1.csv` (gộp `r2_L1_K2.csv`, `r2_L2_K2.csv`, `r2_L3_K2.csv` theo SUBMISSION Day 24) · lệnh: `python scripts/prelabel.py cost … --frame s04f19`
 
 | So sánh | Giữ nguyên | Sửa | Xóa | Thêm | Công sửa (0,3·xóa + 1·thêm + 0,5·sửa) |
 |---|---:|---:|---:|---:|---:|
 | pre-label → bản bạn sửa | | | | | |
-| pre-label → Day 24 v1 | | | | | |
+| pre-label → Day 24 v1 | 11 | 3 | 7 | 4 | 7,6 |
 | bản bạn sửa → Day 24 v1 | | | | | |
 
-Vẽ mới toàn bộ tốn 1 × số box. Sửa pre-label tiết kiệm được: <…>
+Vẽ mới toàn bộ tốn 1 × số box. Sửa pre-label tiết kiệm được: so với bản v1, vẽ mới tốn 18 công, sửa pre-label tốn 7,6 công, tiết kiệm 57,8%. Công lớn nhất đến từ 4 box phải thêm (4,0), rồi tới 3 box phải sửa (1,5) và 7 box phải xóa (2,1). Lưu ý: 5/7 box bị xóa nằm ngoài 30 m (30,1–41,9 m), bị bỏ vì guideline v1 Day 24 chỉ gán nhãn trong 30 m, không phải box ma; chỉ p20 (28,7 m) và p21 (27,8 m) bị xóa trong phạm vi.
 
-Một lỗi `checks.py` bắt được: <…> · Một lỗi nó bỏ sót: <…>
+Một lỗi `checks.py` bắt được: p2 (Car, score 0,95, cách 12,9 m) ngược đầu, lệch yaw 178° so với v1, cờ `E1/R_NGUOC_DAU`. Script cũng bắt đúng p14 (E1, lệch 177°) và p17 (E2, đáy cao hơn v1 0,38 m). Có 2 cờ sai: p6 và p16 bị gắn `E1/R_HUONG_TRUC` nhưng yaw khớp v1 (lệch 0°), nên 3/5 cờ đúng. · Một lỗi nó bỏ sót: cả 4 box thiếu (E5) mà v1 phải thêm, trong đó có 2 Cyclist (cách 12,3 m và 24,4 m). `checks.py` chỉ soát box đã có nên không thể bắt E5. Script chỉ soát 16/21 box vì bỏ qua box ngoài 30 m (`RANGE_M = 30`), và cũng không cờ p20, p21 là hai box v1 xóa trong phạm vi.
 
 ## 3 box tôi tin
 
 | Frame | box_id | Class | pp_score | Vì sao tin |
 |---|---|---|---|---|
-| | | | | |
+| s04f19 | p1 | Car | 0,96 | Gần (8,5 m), v1 giữ nguyên: tâm lệch 0,10 m, yaw lệch 0°, đáy lệch 0,06 m |
+| s04f19 | p4 | Car | 0,94 | 13,3 m, khớp v1 tuyệt đối (tâm, kích thước, yaw lệch 0) |
+| s04f19 | p13 | Car | 0,88 | 18,7 m, khớp v1 tuyệt đối, không có cờ nào |
 
 ## 3 box tôi không tin
 
 | Frame | box_id | Class | pp_score | Vì sao không tin |
 |---|---|---|---|---|
-| | | | | |
+| s04f19 | p2 | Car | 0,95 | Score cao nhưng ngược đầu 178° (E1): score không bảo đảm hướng |
+| s04f19 | p17 | Car | 0,77 | Đáy cao hơn v1 0,38 m (E2, vượt ngưỡng 0,3 m) |
+| s04f19 | p21 | Car | 0,60 | Score thấp nhất, cách 27,8 m (trong phạm vi 30 m) nhưng v1 xóa |
 
-Tôi tin model ở <class / khoảng cách / tình huống> vì <bằng chứng>.
+Tôi tin model ở Car trong khoảng 25 m về vị trí và kích thước: 12 box Car trong 25 m không box nào bị xóa, 9 giữ nguyên, và không box nào lệch tâm quá 0,3 m hay sai kích thước; 3 box phải sửa đều do hướng hoặc độ cao đáy. Tôi không tin model về hướng xe (2 box ngược đầu dù score ≥ 0,86) và về Cyclist (model bỏ sót cả 2 Cyclist của frame).
