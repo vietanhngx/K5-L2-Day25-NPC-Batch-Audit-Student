@@ -4,11 +4,11 @@ Frame Day 24 đã đo: s04f19 (lát L3 của Day 24, không thuộc 6 lô hôm n
 
 | So sánh | Giữ nguyên | Sửa | Xóa | Thêm | Công sửa (0,3·xóa + 1·thêm + 0,5·sửa) |
 |---|---:|---:|---:|---:|---:|
-| pre-label → bản bạn sửa | 17 | 1 | 3 | 3 | 4,4 |
+| pre-label → bản bạn sửa | 15 | 3 | 3 | 3 | 5,4 |
 | pre-label → Day 24 v1 | 11 | 3 | 7 | 4 | 7,6 |
-| bản bạn sửa → Day 24 v1 | 11 | 6 | 4 | 1 | 5,2 |
+| bản bạn sửa → Day 24 v1 | 13 | 4 | 4 | 1 | 4,2 |
 
-Vẽ mới toàn bộ tốn 1 × số box. Sửa pre-label tiết kiệm được: bản tôi sửa có 21 box, vẽ mới tốn 21 công, sửa tốn 4,4 công, tiết kiệm 79%. Tôi xóa p12, p20, p21, hạ p17 (cao −0,41 m, đáy −0,32 m) và thêm 2 Car, 1 Cyclist. Bản sửa vẫn cách v1 5,2 công: còn 2 box ngược đầu tôi chưa sửa (p2, p14, lệch 177–178°), 4 box ngoài 30 m mà v1 bỏ theo phạm vi, 1 Cyclist ở 24,4 m vẫn thiếu, và Car thêm ở 19,6 m dài hơn v1 1,0 m. So với bản v1, vẽ mới tốn 18 công, sửa pre-label tốn 7,6 công, tiết kiệm 57,8%. Công lớn nhất đến từ 4 box phải thêm (4,0), rồi tới 3 box phải sửa (1,5) và 7 box phải xóa (2,1). Lưu ý: 5/7 box bị xóa nằm ngoài 30 m (30,1–41,9 m), bị bỏ vì guideline v1 Day 24 chỉ gán nhãn trong 30 m, không phải box ma; chỉ p20 (28,7 m) và p21 (27,8 m) bị xóa trong phạm vi.
+Vẽ mới toàn bộ tốn 1 × số box. Sửa pre-label tiết kiệm được: bản tôi sửa có 21 box, vẽ mới tốn 21 công, sửa tốn 5,4 công, tiết kiệm 74%. Tôi xóa p12, p20, p21, hạ p17 (cao −0,41 m, đáy −0,32 m), xoay 180° hai box ngược đầu p2, p14 và thêm 2 Car, 1 Cyclist. Bản sửa còn cách v1 4,2 công, phần lớn là 4 box ngoài 30 m mà v1 bỏ theo phạm vi (1,2 công) và 1 Cyclist ở 24,4 m tôi bỏ sót (1,0 công); 4 box còn khác v1 trên ngưỡng sửa, lớn nhất là Car tôi thêm ở 19,6 m dài hơn v1 1,0 m. So với bản v1, vẽ mới tốn 18 công, sửa pre-label tốn 7,6 công, tiết kiệm 57,8%. Công lớn nhất đến từ 4 box phải thêm (4,0), rồi tới 3 box phải sửa (1,5) và 7 box phải xóa (2,1). Lưu ý: 5/7 box bị xóa nằm ngoài 30 m (30,1–41,9 m), bị bỏ vì guideline v1 Day 24 chỉ gán nhãn trong 30 m, không phải box ma; chỉ p20 (28,7 m) và p21 (27,8 m) bị xóa trong phạm vi.
 
 Một lỗi `checks.py` bắt được: p2 (Car, score 0,95, cách 12,9 m) ngược đầu, lệch yaw 178° so với v1, cờ `E1/R_NGUOC_DAU`. Script cũng bắt đúng p14 (E1, lệch 177°) và p17 (E2, đáy cao hơn v1 0,38 m). Có 2 cờ sai: p6 và p16 bị gắn `E1/R_HUONG_TRUC` nhưng yaw khớp v1 (lệch 0°), nên 3/5 cờ đúng. · Một lỗi nó bỏ sót: cả 4 box thiếu (E5) mà v1 phải thêm, trong đó có 2 Cyclist (cách 12,3 m và 24,4 m). `checks.py` chỉ soát box đã có nên không thể bắt E5. Script chỉ soát 16/21 box vì bỏ qua box ngoài 30 m (`RANGE_M = 30`), và cũng không cờ p20, p21 là hai box v1 xóa trong phạm vi.
 
